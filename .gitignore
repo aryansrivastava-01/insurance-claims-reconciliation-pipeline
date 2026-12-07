@@ -1,0 +1,16 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# macOS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Temporary test outputs (if any)
+data/db/test_*.db
+reports/test_*.xlsx

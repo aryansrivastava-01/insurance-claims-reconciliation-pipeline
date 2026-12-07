@@ -1,0 +1,31 @@
+{
+  "raw_row_count": 1000,
+  "cleaned_row_count": 999,
+  "quarantine_row_count": 1,
+  "exact_duplicates_quarantined": 0,
+  "duplicate_policy_numbers_quarantined": 0,
+  "date_logic_violations_quarantined": 1,
+  "invalid_numeric_quarantined": 0,
+  "placeholders_replaced": {
+    "collision_type": 178,
+    "property_damage": 360,
+    "police_report_available": 343
+  },
+  "nulls_imputed": {
+    "authorities_contacted": 91
+  },
+  "negative_umbrella_corrected": 1,
+  "iqr_outlier_counts": {
+    "policy_annual_premium": 9,
+    "total_claim_amount": 1,
+    "property_claim": 5,
+    "injury_claim": 0,
+    "vehicle_claim": 0
+  },
+  "raw_total_premium": 1256406.15,
+  "cleaned_total_premium": 1255432.65,
+  "quarantine_total_premium": 973.5,
+  "raw_total_claim": 52761940.0,
+  "cleaned_total_claim": 52710850.0,
+  "quarantine_total_claim": 51090.0
+}
